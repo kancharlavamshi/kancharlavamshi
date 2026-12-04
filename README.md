@@ -1,61 +1,54 @@
-<a href="https://github.com/kancharlavamshi?tab=repositories"><img src="assets/clarity.svg" width="100%" alt="Applied intelligence — Research, Engineering, Computation"></a>
+<img src="assets/header.svg" width="100%" alt="Kancharla Vamshi Krishna: AI Engineer, Forward Deployed Engineer, Research Scientist">
 
-# Kancharla Vamshi Krishna
+I build AI systems end to end: framing the problem, researching the method and shipping it into production. My work spans **LLM and agentic systems**, **retrieval-augmented generation**, **computer vision** and **medical AI**.
 
-**Forward Deployed Engineer · AI Engineer · Research Scientist**
+[LinkedIn](https://www.linkedin.com/in/kancharla-vamshi-krishna-2a3a96b0) · [All repositories](https://github.com/kancharlavamshi?tab=repositories)
 
-Applied AI research at the intersection of agentic intelligence, foundation models, knowledge representation and computational learning.
+## What I do
 
-[Explore repositories →](https://github.com/kancharlavamshi?tab=repositories)
+**AI Engineering**: LLM applications, multi-agent workflows, tool calling, MCP, RAG and evaluation.<br>
+**Forward Deployment**: turning stakeholder requirements into integrated, production systems on APIs and cloud.<br>
+**Research**: foundation models, self-supervised learning, attention mechanisms and multimodal learning.
 
-### Flagship systems
+`Python` `PyTorch` `FastAPI` `PostgreSQL / pgvector` `LangGraph` `Next.js` `Docker` `AWS` `GCP`
 
-Selected implementations across intelligent retrieval, model extensibility and applied deep learning.
+## Projects
 
-<a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Knowledge%20Copilot"><img src="assets/knowledge-copilot.svg" width="360" alt="RAG / 01"></a>
+### LLM, agentic and retrieval systems
+- **[Knowledge Copilot](https://github.com/kancharlavamshi/knowledge-copilot-ai)**: conversational RAG that shows its retrieval pipeline live and cites sources.
+- **[Enterprise RAG Intelligence](https://github.com/kancharlavamshi/enterprise-rag-system)**: multi-source retrieval with role-based access control and citations.
+- **[Local LLMs on the Web via MCP](https://github.com/kancharlavamshi/Bridging-Local-LLMs-to-the-Web-via-MCP)**: a setup giving an on-device model live web search.
+- **[DocChat](https://github.com/kancharlavamshi/rag-chatbot)**: questions over PDFs, answered with filename and page citations.
+- **[Understanding RAG Internals](https://github.com/kancharlavamshi/Understanding-RAG-Internals-Decoding-Strategies-Retrieval-Quality-and-Local-LLM-Behavior)**: how retrieval and decoding settings shape a local model.
+- **[RAG from Scratch](https://github.com/kancharlavamshi/Build-Your-Own-RAG-System-from-Scratch-A-Complete-Local-LLM-FAISS-Implementation)**: a local study assistant with FAISS and BGE embeddings.
 
-<h4><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Knowledge%20Copilot">Knowledge Copilot</a></h4><p><b>Problem.</b> Generated answers are difficult to trust when retrieval is hidden.</p><p><b>Approach.</b> Expose retrieval stages and cite source documents.</p><p><b>Implementation.</b> FastAPI, PostgreSQL with pgvector, server-sent events, Next.js.</p><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Knowledge%20Copilot">Find repository →</a>
+### Computer vision and medical AI
+- **[Capsule Endoscopy Classification](https://github.com/kancharlavamshi/Capsule-Vision)**: ten-class abnormality recognition with EfficientNet-B7 and masked U-Net features.
+- **[Spatial Encoding of BOLD fMRI](https://github.com/kancharlavamshi/Spatial-encoding-of-BOLD-fmri-time-series-for-categorical-static-images-across-visual-dataset)**: fMRI time series recast as images for visual category classification.
 
+### Applied automation
+- **[Renovation Lead Assistant](https://github.com/kancharlavamshi/AI-WhatsApp-Renovation-Lead-Qualification-Booking-Bot)**: WhatsApp lead qualification and calendar booking.
+- **[Lead Generation Agent](https://github.com/kancharlavamshi/AI-LEAD-GENERATION-AGENT)**: LLM-personalised outreach email from a lead list.
 
-<a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Enterprise%20RAG%20Intelligence"><img src="assets/enterprise-rag.svg" width="360" alt="KNOWLEDGE / 02"></a>
+## Research and publications
 
-<h4><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Enterprise%20RAG%20Intelligence">Enterprise RAG Intelligence</a></h4><p><b>Problem.</b> Organizational knowledge is siloed and access varies by user.</p><p><b>Approach.</b> Resolve role permissions and classify intent before generating cited answers.</p><p><b>Implementation.</b> FastAPI and ChromaDB; documents, SQL and JSON logs.</p><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Enterprise%20RAG%20Intelligence">Find repository →</a>
+### 2026
+- *Weave Before You Weigh: Interleaved Head Attention for Multimodal Physiological Stress Recognition in the Wild.* **ECCV Workshop (ABAW)**
+- *Self-Supervised Denoising Reconstruction Outperforms Foundation Models for Capsule Endoscopy Abnormality Classification.* **MICCAI Workshop (AI for Safe Surgery)**
+- *Surgical Foundation Model Ensembles for Predicting Annotator Disagreement in Critical View of Safety Assessments.* **MICCAI Workshop (Clinical-driven Robotics and Embodied AI)**
+- *A Quantum Kernel SVM on Supervised β-VAE Latents: A Hybrid Pipeline for Alzheimer’s Classification from 3D Brain MR.* **ICONIP**
+- *Sex-based Network-Specific Differences in Connectomes: A Krakencoder-Based Analysis.* **ICONIP**
 
+<details>
+<summary><b>2023 to 2025</b></summary>
 
-<a href="https://github.com/kancharlavamshi/Bridging-Local-LLMs-to-the-Web-via-MCP"><img src="assets/local-llm-mcp.svg" width="360" alt="AGENTS / 03"></a>
+- *Contextual Corpus Callosum Analysis for Differentiating Early and Late Mild Cognitive Impairment.* **IEEE EMBC 2025**
+- *YOLOv5-based Detection and Classification of Early and Late Mild Cognitive Impairment through Corpus Callosum Analysis.* **AAIC 2024**
+- *YOLOv7-DocInstSeg: Efficient Instance Segmentation Framework for Document Analysis and Recognition.* **AI-ML Systems 2023**
+- *An Automotive Radar Dataset for Object Classification.* **IEEE ICASSP 2023**
+- *Spatial Encoding of BOLD fMRI Time Series for Categorizing Static Images across Visual Datasets: A Pilot Study on Human Vision.* **IEEE TENCON 2023**
+- *Detecting Linear Block Codes via Deep Learning.* **IEEE WCNC 2023**
 
-<h4><a href="https://github.com/kancharlavamshi/Bridging-Local-LLMs-to-the-Web-via-MCP">Local LLMs on the Web via MCP</a></h4><p><b>Problem.</b> Local models have limited access to current information.</p><p><b>Approach.</b> Allow a local model to invoke web search through MCP.</p><p><b>Implementation.</b> LM Studio, Gemma and a DuckDuckGo MCP server.</p><a href="https://github.com/kancharlavamshi/Bridging-Local-LLMs-to-the-Web-via-MCP">Source code →</a>
+</details>
 
-
-<a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Capsule%20Endoscopy%20Classification"><img src="assets/capsule-endoscopy.svg" width="360" alt="VISION / 04"></a>
-
-<h4><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Capsule%20Endoscopy%20Classification">Capsule Endoscopy Classification</a></h4><p><b>Problem.</b> Findings vary across capsule endoscopy images.</p><p><b>Approach.</b> Combine masked U-Net encoder features with an attention-equipped classifier.</p><p><b>Implementation.</b> PyTorch, EfficientNet-B7, training and evaluation scripts.</p><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Capsule%20Endoscopy%20Classification">Find repository →</a>
-
-
-<a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Spatial%20Encoding%20of%20BOLD%20fMRI"><img src="assets/bold-fmri.svg" width="360" alt="NEUROIMAGING / 05"></a>
-
-<h4><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Spatial%20Encoding%20of%20BOLD%20fMRI">Spatial Encoding of BOLD fMRI</a></h4><p><b>Problem.</b> Investigate whether fMRI time series can identify viewed image categories.</p><p><b>Approach.</b> Encode time series using Gramian Angular and Markov Transition Fields.</p><p><b>Implementation.</b> Parallel convolutional networks over two-dimensional encodings.</p><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Spatial%20Encoding%20of%20BOLD%20fMRI">Find repository →</a>
-
-### Selected work
-
-<table><tr>
-<td width="33%" valign="top"><a href="https://github.com/kancharlavamshi/Understanding-RAG-Internals-Decoding-Strategies-Retrieval-Quality-and-Local-LLM-Behavior"><img src="assets/rag-internals.svg" alt="Understanding RAG Internals" width="220"></a><br><sub>MODEL EVALUATION</sub><br><b><a href="https://github.com/kancharlavamshi/Understanding-RAG-Internals-Decoding-Strategies-Retrieval-Quality-and-Local-LLM-Behavior">Understanding RAG Internals</a></b><br>How retrieval and decoding settings shape local model responses.<br></td>
-<td width="33%" valign="top"><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=RAG%20from%20Scratch"><img src="assets/rag-from-scratch.svg" alt="RAG from Scratch" width="220"></a><br><sub>LOCAL INFERENCE</sub><br><b><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=RAG%20from%20Scratch">RAG from Scratch</a></b><br>PDF course notes to a study assistant with FAISS, BGE and a local LLM.<br></td>
-<td width="33%" valign="top"><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=DocChat"><img src="assets/docchat.svg" alt="DocChat" width="220"></a><br><sub>DOCUMENT INTELLIGENCE</sub><br><b><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=DocChat">DocChat</a></b><br>Questions over PDFs with filename and page citations.<br></td>
-</tr></table>
-
-<table><tr>
-<td width="50%" valign="top"><a href="https://github.com/kancharlavamshi/AI-WhatsApp-Renovation-Lead-Qualification-Booking-Bot"><img src="assets/renovation-agent.svg" alt="Renovation Lead Assistant" width="220"></a><br><sub>CONVERSATIONAL AUTOMATION</sub><br><b><a href="https://github.com/kancharlavamshi/AI-WhatsApp-Renovation-Lead-Qualification-Booking-Bot">Renovation Lead Assistant</a></b><br>WhatsApp qualification and calendar booking with n8n and Groq.<br></td>
-<td width="50%" valign="top"><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Lead%20Generation%20Agent"><img src="assets/lead-generation.svg" alt="Lead Generation Agent" width="220"></a><br><sub>AI AUTOMATION</sub><br><b><a href="https://github.com/kancharlavamshi?tab=repositories&amp;q=Lead%20Generation%20Agent">Lead Generation Agent</a></b><br>LLM-personalized outreach from a lead list in Python.<br></td>
-</tr></table>
-
-
-### Research & engineering domains
-
-| Agentic intelligence | Knowledge & retrieval | Model behavior | Medical & neural imaging |
-| --- | --- | --- | --- |
-| [Local LLMs on the Web via MCP](https://github.com/kancharlavamshi/Bridging-Local-LLMs-to-the-Web-via-MCP) | [Knowledge Copilot](https://github.com/kancharlavamshi?tab=repositories&q=Knowledge%20Copilot) | [Understanding RAG Internals](https://github.com/kancharlavamshi/Understanding-RAG-Internals-Decoding-Strategies-Retrieval-Quality-and-Local-LLM-Behavior) | [Capsule Endoscopy Classification](https://github.com/kancharlavamshi?tab=repositories&q=Capsule%20Endoscopy%20Classification) |
-| [Renovation Lead Assistant](https://github.com/kancharlavamshi/AI-WhatsApp-Renovation-Lead-Qualification-Booking-Bot) | [Enterprise RAG Intelligence](https://github.com/kancharlavamshi?tab=repositories&q=Enterprise%20RAG%20Intelligence) | [RAG from Scratch](https://github.com/kancharlavamshi?tab=repositories&q=RAG%20from%20Scratch) | [Spatial Encoding of BOLD fMRI](https://github.com/kancharlavamshi?tab=repositories&q=Spatial%20Encoding%20of%20BOLD%20fMRI) |
-| [Lead Generation Agent](https://github.com/kancharlavamshi?tab=repositories&q=Lead%20Generation%20Agent) | [DocChat](https://github.com/kancharlavamshi?tab=repositories&q=DocChat) |  |  |
-
-<p align="center"><a href="https://github.com/kancharlavamshi?tab=repositories"><b>Explore all repositories →</b></a></p>
+<img src="assets/footer.svg" width="100%" alt="Have a hard problem in applied AI? Let's talk.">
